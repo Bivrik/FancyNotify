@@ -32,6 +32,7 @@ public class GeneralConfig extends Config implements ListenerRegistrar {
     public Setting<Integer> notificationsWidth = new Setting<>(160);
     public Setting<Orientation> orientation = new Setting<>(Orientation.VERTICAL);
     public Setting<Anchor> anchor = new Setting<>(Anchor.TOP_RIGHT);
+    public Setting<Integer> intervalDays = new Setting<>(10);
     public Setting<Animation> animation = new Setting<>(Animation.VANILLA);
     public Setting<Integer> animationDuration = new Setting<>(15);
     public Setting<Boolean> particlesEnabled = new Setting<>(true);
@@ -112,6 +113,7 @@ public class GeneralConfig extends Config implements ListenerRegistrar {
                 .append("notificationsWidth", notificationsWidth.get())
                 .append("orientation", orientation.get())
                 .append("anchor", anchor.get())
+                .append("intervalDays", intervalDays.get())
                 .append("animation", animation.get())
                 .append("animationDurationTicks", animationDuration.get())
                 .append("particlesEnabled", particlesEnabled.get())

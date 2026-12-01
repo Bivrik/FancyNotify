@@ -28,6 +28,7 @@ public class SettingsScreen extends UniversalScreen {
     private static final Component DISPLAY_TIME_LABEL = Component.translatable("options.notifications.display_time");
     private static final Component ORIENTATION_LABEL = Components.of("label.notification.orientation");
     private static final Component ANCHOR_LABEL = Components.of("label.notification.anchor");
+    private static final Component INTERVAL_DAYS_LABEL = Components.of("label.notification.interval_days");
     private static final Component PADDING_LABEL = Components.of("label.notification.padding");
     private static final Component ANIMATION_LABEL = Components.of("label.notification.animation");
     private static final Component AMOUNT_LABEL = Components.of("label.notification.max_amount");
@@ -38,6 +39,7 @@ public class SettingsScreen extends UniversalScreen {
     private static final Component DISPLAY_TIME_TOOLTIP = Component.translatable("options.notifications.display_time.tooltip");
     private static final Component ORIENTATION_TOOLTIP = Components.of("tooltip.orientation");
     private static final Component ANCHOR_TOOLTIP = Components.of("tooltip.anchor");
+    private static final Component INTERVAL_DAYS_TOOLTIP = Components.of("tooltip.interval_days");
     private static final Component ANIMATION_TOOLTIP = Components.of("tooltip.animation");
     private static final Component PARTICLES_TOOLTIP = Components.of("tooltip.particles");
 
@@ -52,6 +54,7 @@ public class SettingsScreen extends UniversalScreen {
     private Slider displayTimeSlider;
     private CycleButton<GeneralConfig.Orientation> orientationCycleButton;
     private CycleButton<GeneralConfig.Anchor> anchorCycleButton;
+    private IntegerEditBox intervalDaysEditBox;
     private CycleButton<Boolean> particlesCycleButton;
     private CycleButton<GeneralConfig.Animation> animationCycleButton;
     private Slider animationDurationSlider;
@@ -118,6 +121,12 @@ public class SettingsScreen extends UniversalScreen {
                 .withTooltip(value -> Tooltip.create(ANIMATION_TOOLTIP))
                 .create(0, 0, SettingsList.WidgetWidth.BIG.getWidth(), Button.DEFAULT_HEIGHT, ANIMATION_LABEL, (button, value) -> animation.set(value));
         list.addElement(animationCycleButton, SettingsList.WidgetWidth.BIG);
+
+        Setting<Integer> intervalDays = configManager.getGeneralConfig().intervalDays;
+        intervalDaysEditBox = new IntegerEditBox(this.font, 0, 0, SettingsList.WidgetWidth.MEDIUM.getWidth(), Button.DEFAULT_HEIGHT, intervalDaysEditBox, INTERVAL_DAYS_LABEL, intervalDays.get());
+        intervalDaysEditBox.setResponder(value -> intervalDaysEditBox.setIntegerResponder(iValue -> intervalDays.set(Math.clamp(iValue, 1, 1000))));
+        intervalDaysEditBox.setTooltip(Tooltip.create(INTERVAL_DAYS_TOOLTIP));
+        list.addElement(intervalDaysEditBox);
 
         Setting<Integer> maxAmount = configManager.getGeneralConfig().maxAmount;
         maxAmountSlider = new Slider(0, 0, SettingsList.WidgetWidth.MEDIUM.getWidth(), Button.DEFAULT_HEIGHT, AMOUNT_LABEL, maxAmount.get(), 1, 12);

@@ -72,7 +72,7 @@ public final class FancyNotify {
         weatherManager = new WeatherManager(notificationManager);
         biomeManager = new BiomeManager(minecraft, notificationManager);
         musicManager = new MusicManager(minecraft.options, notificationManager);
-        dayCounterManager = new DayCounterManager(minecraft, notificationManager);
+        dayCounterManager = new DayCounterManager(minecraft, notificationManager, configManager);
     }
 
     public void onClientTick() {

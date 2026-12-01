@@ -25,6 +25,7 @@
   "fancynotify.label.notification.width": "Notifications Width",
   "fancynotify.label.notification.orientation": "Orientation",
   "fancynotify.label.notification.anchor": "Anchor",
+  "fancynotify.label.notification.interval_days": "Interval Days",
   "fancynotify.label.notification.padding": "Padding",
   "fancynotify.label.notification.animation": "Animation",
   "fancynotify.label.notification.max_amount": "Max Amount",
@@ -37,6 +38,7 @@
   "fancynotify.tooltip.player_logins": "This notification is not yet stable! It is not recommended on servers with big online.",
   "fancynotify.tooltip.orientation": "Represents how notifications will be added to the previous ones.",
   "fancynotify.tooltip.anchor": "Represents position where notifications will be shown.",
+  "fancynotify.tooltip.interval_days": "Sets an interval between announcements of new days for Day Counter notification.",
   "fancynotify.tooltip.animation": "Affects how notifications appear.",
   "fancynotify.tooltip.particles": "Represents an ability to spawn new particles upon getting some notifications.",
 
