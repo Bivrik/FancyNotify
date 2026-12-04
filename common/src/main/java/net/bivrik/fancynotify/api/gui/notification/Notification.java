@@ -93,7 +93,7 @@ public abstract class Notification {
         return getHeight() / 2;
     }
 
-    public final int getWidth() {
+    public int getWidth() {
         return Math.max(getMinWidth(), userPreferredWidth);
     }
 
