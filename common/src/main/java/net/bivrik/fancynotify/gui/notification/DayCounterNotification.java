@@ -17,14 +17,14 @@ public class DayCounterNotification extends FancyNotification {
     private static final ResourceLocation BACKGROUND = ResourceLocations.of("notifications/day_counter");
     private static final Component TITLE = Component.translatable("fancynotify.gui.day_counter.title");
     private static final String MESSAGE_KEY = "fancynotify.gui.day_counter.message";
-    private static final ResourceLocation ICON = ResourceLocations.of("icons/icon_test");
-    private static final int TITLE_COLOR = Color.CYAN;
+    private static final ResourceLocation ICON = ResourceLocations.of("icons/clock");
+    private static final int TITLE_COLOR = Color.create(72, 255, 66);
 
     private boolean isCelebrated;
 
     public DayCounterNotification(int dayCount) {
         super(TITLE, Component.translatable(MESSAGE_KEY, dayCount));
-        setIcon(new SpriteIcon(ICON, 16, 16));
+        setIcon(new SpriteIcon(ICON, 20, 20));
     }
 
     @Override
@@ -65,6 +65,6 @@ public class DayCounterNotification extends FancyNotification {
         graphics.sprite(BACKGROUND, 0, 0, getWidth(), getHeight());
         graphics.text(getTitle(), getTextLeftPadding(), 7, TITLE_COLOR);
         graphics.multilineText(getMessageLines(), getTextLeftPadding(), 18, -1);
-        graphics.icon(getIcon(), 8, getCenterY() - 8);
+        graphics.icon(getIcon(), 6, getCenterY() - 10);
     }
 }
