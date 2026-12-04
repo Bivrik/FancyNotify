@@ -7,11 +7,13 @@ import net.bivrik.fancynotify.api.gui.notification.NotificationIdentifier;
 import net.bivrik.fancynotify.config.ConfigManager;
 import net.bivrik.fancynotify.config.data.GeneralConfig;
 import net.bivrik.fancynotify.core.Log;
+import net.bivrik.fancynotify.gui.notification.WrappedToastNotification;
 import net.bivrik.fancynotify.notification.animation.Easing;
 import net.bivrik.fancynotify.notification.animation.Keyframe;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.toasts.Toast;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -69,6 +71,22 @@ public class NotificationEngineImpl implements NotificationEngine {
         allEntries.clear();
         entryQueue.clear();
         showingHolders.clear();
+    }
+
+    // Used Minecraft's method of finding matching toasts
+    @Override
+    public <T extends Toast> T findWrappedToast(Class<T> toastClass, Object token) {
+        for (var entry : allEntries) {
+            if (entry.getContent() instanceof WrappedToastNotification wrappedToast) {
+                Toast toast = wrappedToast.getToast();
+                if (toastClass.isAssignableFrom(toast.getClass()) && token.equals(toast.getToken())) {
+                    //noinspection unchecked
+                    return (T) toast;
+                }
+            }
+        }
+
+        return null;
     }
 
     private boolean isShowingListFull() {
