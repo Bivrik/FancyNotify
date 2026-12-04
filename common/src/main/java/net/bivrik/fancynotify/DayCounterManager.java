@@ -34,7 +34,7 @@ public class DayCounterManager {
 
             int dayCount = (int) Math.floor(minecraft.level.getDayTime() / 24000.0);
 
-            if (dayCount != lastDaySaved) {
+            if (dayCount != lastDaySaved && dayCount != 0) {
                 Log.info("[DEBUG] New day: {}", dayCount);
                 if (dayCount % configManager.getGeneralConfig().intervalDays.get() == 0) {
                     notificationManager.add(new DayCounterNotification(dayCount));
