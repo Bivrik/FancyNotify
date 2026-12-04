@@ -40,12 +40,12 @@ public class NotificationStateMachine {
                 }
             }
             case VISIBLE -> {
-                if (offsetElapsedTicks >= durationTicks - animationDurationTicks) {
+                if (offsetElapsedTicks >= durationTicks + animationDurationTicks) {
                     changeState(NotificationState.HIDING, elapsedTicks);
                 }
             }
             case HIDING -> {
-                if (offsetElapsedTicks >= durationTicks) {
+                if (offsetElapsedTicks >= durationTicks + animationDurationTicks * 2) {
                     changeState(NotificationState.REMOVAL, elapsedTicks);
                 }
             }
