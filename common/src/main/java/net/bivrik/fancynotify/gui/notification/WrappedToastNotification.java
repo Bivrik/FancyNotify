@@ -8,7 +8,6 @@ import net.minecraft.network.chat.Component;
 
 public class WrappedToastNotification extends FancyNotification {
     private static final Component EMPTY_COMPONENT = Component.empty();
-    private static final int KEEP_ALIVE_TICKS = 10;
 
     private final Toast toast;
     private final ToastComponent toastComponent;
@@ -52,7 +51,7 @@ public class WrappedToastNotification extends FancyNotification {
     protected void onRender(NotificationGraphics graphics) {
         var toastVisibility = toast.render(graphics.unwrap(), toastComponent, (long) (timeTicks * 50));
         if (toastVisibility == Toast.Visibility.HIDE && !isHidden) {
-            durationTicks = timeTicks + KEEP_ALIVE_TICKS;
+            durationTicks = timeTicks;
             isHidden = true;
         }
     }
