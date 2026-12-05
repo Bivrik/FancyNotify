@@ -6,24 +6,24 @@ import net.bivrik.fancynotify.api.gui.notification.NotificationContext;
 import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.particle.Particle2DSetup;
 import net.bivrik.fancynotify.utility.Color;
+import net.bivrik.fancynotify.utility.Components;
 import net.bivrik.fancynotify.utility.ResourceLocations;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.client.sounds.SoundManager;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 
 public class DayCounterNotification extends FancyNotification {
     private static final ResourceLocation BACKGROUND = ResourceLocations.of("notifications/day_counter");
-    private static final Component TITLE = Component.translatable("fancynotify.gui.day_counter.title");
-    private static final String MESSAGE_KEY = "fancynotify.gui.day_counter.message";
+    private static final String TITLE_PATH = "gui.day_counter.title";
+    private static final String MESSAGE_PATH = "gui.day_counter.message";
     private static final ResourceLocation ICON = ResourceLocations.of("icons/clock");
-    private static final int TITLE_COLOR = Color.create(72, 255, 66);
+    private static final int TITLE_COLOR = Color.create(0, 255, 255);
 
     private boolean isCelebrated;
 
     public DayCounterNotification(int dayCount) {
-        super(TITLE, Component.translatable(MESSAGE_KEY, dayCount));
+        super(Components.randomized(TITLE_PATH, 4), Components.randomized(MESSAGE_PATH, 3, dayCount));
         setIcon(new SpriteIcon(ICON, 20, 20));
     }
 
