@@ -25,6 +25,8 @@ public class FiltersScreen extends UniversalScreen {
     private static final Component BIOME_NOTIFICATION_TITLE = Components.of("label.biomes");
     private static final Component PLAYER_LOGIN_NOTIFICATION_TITLE = Components.of("label.player_logins");
     private static final Component PLAYER_LOGIN_NOTIFICATION_TOOLTIP = Components.of("tooltip.player_logins");
+    private static final Component UNSUPPORTED_TOASTS_WRAPPING_TITLE = Components.of("label.wrapping_toasts");
+    private static final Component UNSUPPORTED_TOASTS_WRAPPING_TOOLTIP = Components.of("tooltip.wrapping_toasts");
     private static final Component FIELD_GUIDE_NOTIFICATION_TITLE = Components.of("label.field_guide.notifications");
     private static final Component SPECTRUM_MESSAGE_NOTIFICATION_TITLE = Components.of("label.spectrum.messages");
     private static final Component SPECTRUM_REVELATION_NOTIFICATION_TITLE = Components.of("label.spectrum.revelations");
@@ -42,6 +44,7 @@ public class FiltersScreen extends UniversalScreen {
     private CycleButton<Boolean> biomeButton;
     private CycleButton<Boolean> dayCounterButton;
     private CycleButton<Boolean> playerLoginButton;
+    private CycleButton<Boolean> unsupportedToastsButton;
     private CycleButton<Boolean> fieldGuideButton;
     private CycleButton<Boolean> spectrumMessageButton;
     private CycleButton<Boolean> spectrumRevelationButton;
@@ -80,6 +83,8 @@ public class FiltersScreen extends UniversalScreen {
         list.addElement(dayCounterButton);
         playerLoginButton = createCycleButtonWithTooltip(configManager.getFiltersConfig().isLoginPlayerNotificationEnabled, PLAYER_LOGIN_NOTIFICATION_TITLE, PLAYER_LOGIN_NOTIFICATION_TOOLTIP);
         list.addElement(playerLoginButton);
+        unsupportedToastsButton = createCycleButtonWithTooltip(configManager.getFiltersConfig().shouldUnsupportedToastsBeWrapped, UNSUPPORTED_TOASTS_WRAPPING_TITLE, UNSUPPORTED_TOASTS_WRAPPING_TOOLTIP);
+        list.addElement(unsupportedToastsButton);
 
         if (Services.PLATFORM.isModLoaded("fieldguide")) {
             fieldGuideButton = createCycleButton(configManager.getFiltersConfig().isFieldGuideNotificationEnabled, FIELD_GUIDE_NOTIFICATION_TITLE);

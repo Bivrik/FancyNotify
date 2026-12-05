@@ -42,18 +42,18 @@ public class ToastComponentMixin {
             return;
         }
 
-        NotificationManager notificationManager = FancyNotify.getInstance().getNotificationManager();
+        FancyNotify fancyNotify = FancyNotify.getInstance();
+        NotificationManager notificationManager = fancyNotify.getNotificationManager();
         if (notificationManager == null) {
             Log.info("Notification Manager is null. Using vanilla toast system for {}", toast.getClass().getSimpleName());
             return;
         }
 
-        info.cancel();
-
         // They are already handled, but since some mods could do
         // new SystemToast(), avoiding static methods, we catch
         // them here to prevent from duplication
         if (toast instanceof SystemToast) {
+            info.cancel();
             return;
         }
 
@@ -64,6 +64,7 @@ public class ToastComponentMixin {
                 AdvancementNotification notification = new AdvancementNotification(display.getTitle(), display.getType(), display.getIcon());
                 FancyNotify.getInstance().getNotificationManager().add(notification);
             });
+            info.cancel();
             return;
         }
 
@@ -72,6 +73,7 @@ public class ToastComponentMixin {
             if (Services.SPECTRUM.tryHandleMessageToast(toast, notificationManager)
                     || Services.SPECTRUM.tryHandleRevelationToast(toast, notificationManager)
                     || Services.SPECTRUM.tryHandleUnlockedRecipeToast(toast, notificationManager)) {
+                info.cancel();
                 return;
             }
         }
@@ -79,6 +81,7 @@ public class ToastComponentMixin {
         // Handles toasts from Field Guide
         if (Services.PLATFORM.isModLoaded(Constants.FIELD_GUIDE_ID)) {
             if (Services.FIELD_GUIDE.tryHandleToast(toast, notificationManager)) {
+                info.cancel();
                 return;
             }
         }
@@ -88,15 +91,23 @@ public class ToastComponentMixin {
             Class<? extends Toast> toastClass = toast.getClass();
             if (toastClass.getName().startsWith(PUFFISH_SKILLSMOD_PACKAGE)
                     && toastClass.getSimpleName().equals(SKILLSMOD_SIMPLE_TOAST)) {
+                info.cancel();
                 return;
             }
         }
 
-        // Default wrapper for any unsupported toast
-        WrappedToastNotification wrappedToast = new WrappedToastNotification(toast, (ToastComponent) (Object) this);
-        notificationManager.add(wrappedToast);
+        Log.info("Registered unsupported toast: {}!", toast.getClass().getSimpleName());
 
-        Log.info("Registered unsupported toast. Using default wrapper for {}", toast.getClass().getSimpleName());
+        // Default wrapper for any unsupported toast
+        if (fancyNotify.getConfigManager().getFiltersConfig().shouldUnsupportedToastsBeWrapped.get()) {
+            WrappedToastNotification wrappedToast = new WrappedToastNotification(toast, (ToastComponent) (Object) this);
+            notificationManager.add(wrappedToast);
+            Log.info("Using wrapping system to display unsupported toast");
+            info.cancel();
+            return;
+        }
+
+        Log.info("Using vanilla system to display unsupported toast");
     }
 
     // Clears all the toasts and notifications when leaving world

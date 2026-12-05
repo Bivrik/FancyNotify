@@ -19,6 +19,7 @@ public class FiltersConfig extends Config {
     public Setting<Boolean> isBiomeNotificationEnabled = new Setting<>(false);
     public Setting<Boolean> isDayCounterNotificationEnabled = new Setting<>(false);
     public Setting<Boolean> isLoginPlayerNotificationEnabled = new Setting<>(false);
+    public Setting<Boolean> shouldUnsupportedToastsBeWrapped = new Setting<>(true);
     public Setting<Boolean> isFieldGuideNotificationEnabled = new Setting<>(true);
     public Setting<Boolean> isSpectrumMessageNotificationEnabled = new Setting<>(true);
     public Setting<Boolean> isSpectrumRevelationNotificationEnabled = new Setting<>(true);
@@ -36,6 +37,7 @@ public class FiltersConfig extends Config {
                 .append("isBiomeNotificationEnabled", isBiomeNotificationEnabled.get())
                 .append("isDayCounterNotificationEnabled", isDayCounterNotificationEnabled.get())
                 .append("isLoginPlayerNotificationEnabled", isLoginPlayerNotificationEnabled.get())
+                .append("shouldUnsupportedToastsBeWrapped", shouldUnsupportedToastsBeWrapped.get())
                 .append("isFieldGuideNotificationEnabled", isFieldGuideNotificationEnabled.get())
                 .append("isSpectrumMessageNotificationEnabled", isSpectrumMessageNotificationEnabled.get())
                 .append("isSpectrumRevelationNotificationEnabled", isSpectrumRevelationNotificationEnabled.get())
