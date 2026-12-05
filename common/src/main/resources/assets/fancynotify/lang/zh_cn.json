@@ -16,6 +16,7 @@
   "fancynotify.label.weathers": "天气",
   "fancynotify.label.biomes": "生物群系",
   "fancynotify.label.player_logins": "玩家加入",
+  "fancynotify.label.wrapping_toasts": "包装提示框", // machine translation
   "fancynotify.label.field_guide.notifications": "来自 Field Guide", // machine translation
   "fancynotify.label.spectrum.messages": "来自 Spectrum 的消息", // machine translation
   "fancynotify.label.spectrum.revelations": "来自 Spectrum 的启示", // machine translation
@@ -25,6 +26,7 @@
   "fancynotify.label.notification.width": "通知宽度",
   "fancynotify.label.notification.orientation": "排列方向",
   "fancynotify.label.notification.anchor": "显示位置",
+  "fancynotify.label.notification.interval_days": "间隔天数", // machine translation
   "fancynotify.label.notification.padding": "间距",
   "fancynotify.label.notification.animation": "动画",
   "fancynotify.label.notification.max_amount": "最大显示数量",
@@ -35,8 +37,10 @@
   "fancynotify.tooltip.boosty": "通过 Boosty 支持我！<3",
   "fancynotify.tooltip.youtube": "YouTube 频道，有展示视频和其他内容。",
   "fancynotify.tooltip.player_logins": "此通知尚不稳定！不建议在大型服务器上使用。",
+  "fancynotify.tooltip.wrapping_toasts": "原版提示框较难处理，因此未被硬编码的提示框将通过包装的方式进行处理。", // machine translation
   "fancynotify.tooltip.orientation": "决定新通知如何与已有通知排列。",
   "fancynotify.tooltip.anchor": "决定通知在屏幕上的显示位置。",
+  "fancynotify.tooltip.interval_days": "设置天数计数器通知中，新一天公告之间的间隔天数。", // machine translation
   "fancynotify.tooltip.animation": "影响通知出现的方式。",
   "fancynotify.tooltip.particles": "控制获取某些通知时是否生成新的粒子效果。",
 
@@ -50,6 +54,13 @@
   "fancynotify.gui.biome.unknown": "未知（%s）",
   "fancynotify.gui.player_login.message": "加入了游戏！",
   "fancynotify.gui.music.message": "正在播放...",
+  "fancynotify.gui.day_counter.title.0": "达成新里程碑", // machine translation
+  "fancynotify.gui.day_counter.title.1": "恭喜", // machine translation
+  "fancynotify.gui.day_counter.title.2": "有大消息要分享...", // machine translation
+  "fancynotify.gui.day_counter.title.3": "转过身，拿起你的剑，挥舞起来", // machine translation
+  "fancynotify.gui.day_counter.message.0": "欢迎来到第 %s 天！", // machine translation
+  "fancynotify.gui.day_counter.message.1": "第 %s 天已解锁！", // machine translation
+  "fancynotify.gui.day_counter.message.2": "第 %s 天正式开始！", // machine translation
   "fancynotify.gui.anchor.top_left": "左上",
   "fancynotify.gui.anchor.top_right": "右上",
   "fancynotify.gui.anchor.bottom_left": "左下",
