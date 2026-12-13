@@ -1,8 +1,8 @@
 package net.bivrik.fancynotify.compat.spectrum.notification;
 
-import net.bivrik.fancynotify.api.gui.icon.ItemIcon;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.gui.notification.FancyNotification;
+import net.bivrik.fancynotify.internal.gui.icon.ItemIcon;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.utility.Color;
 import net.bivrik.fancynotify.utility.ResourceLocations;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;

@@ -1,6 +1,6 @@
-package net.bivrik.fancynotify.api.gui.icon;
+package net.bivrik.fancynotify.internal.gui.icon;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.ApiStatus;
 

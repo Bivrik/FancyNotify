@@ -1,8 +1,8 @@
 package net.bivrik.fancynotify.notification;
 
-import net.bivrik.fancynotify.api.gui.notification.ExpandableNotification;
-import net.bivrik.fancynotify.api.gui.notification.Notification;
 import net.bivrik.fancynotify.config.ConfigManager;
+import net.bivrik.fancynotify.internal.gui.notification.ExpandableNotification;
+import net.bivrik.fancynotify.internal.gui.notification.Notification;
 import net.minecraft.client.Minecraft;
 
 public class ExpandableNotificationEntry extends NotificationEntry {

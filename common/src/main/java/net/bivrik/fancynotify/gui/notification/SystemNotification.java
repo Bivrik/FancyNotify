@@ -1,10 +1,10 @@
 package net.bivrik.fancynotify.gui.notification;
 
-import net.bivrik.fancynotify.api.gui.icon.SpriteIcon;
-import net.bivrik.fancynotify.api.gui.notification.Notification;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
-import net.bivrik.fancynotify.api.gui.notification.NotificationIdentifier;
 import net.bivrik.fancynotify.core.Log;
+import net.bivrik.fancynotify.internal.gui.icon.SpriteIcon;
+import net.bivrik.fancynotify.internal.gui.notification.Notification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationIdentifier;
 import net.bivrik.fancynotify.utility.Color;
 import net.bivrik.fancynotify.utility.ResourceLocations;
 import net.minecraft.client.gui.components.toasts.SystemToast;

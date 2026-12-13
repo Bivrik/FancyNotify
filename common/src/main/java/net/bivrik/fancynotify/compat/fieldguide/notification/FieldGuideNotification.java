@@ -1,8 +1,8 @@
 package net.bivrik.fancynotify.compat.fieldguide.notification;
 
-import net.bivrik.fancynotify.api.gui.icon.Icon;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.gui.notification.FancyNotification;
+import net.bivrik.fancynotify.internal.gui.icon.Icon;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.utility.ResourceLocations;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;

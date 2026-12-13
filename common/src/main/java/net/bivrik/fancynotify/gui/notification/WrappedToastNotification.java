@@ -1,7 +1,7 @@
 package net.bivrik.fancynotify.gui.notification;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationContext;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationContext;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.minecraft.client.gui.components.toasts.Toast;
 import net.minecraft.client.gui.components.toasts.ToastComponent;
 import net.minecraft.network.chat.Component;

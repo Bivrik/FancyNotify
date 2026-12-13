@@ -1,9 +1,9 @@
 package net.bivrik.fancynotify.gui.notification;
 
 import net.bivrik.fancynotify.FancyNotify;
-import net.bivrik.fancynotify.api.gui.icon.SpriteIcon;
-import net.bivrik.fancynotify.api.gui.notification.NotificationContext;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.icon.SpriteIcon;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationContext;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.particle.Particle2DSetup;
 import net.bivrik.fancynotify.utility.Color;
 import net.bivrik.fancynotify.utility.Components;

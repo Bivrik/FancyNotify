@@ -1,11 +1,10 @@
 package net.bivrik.fancynotify;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.config.ConfigManager;
 import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.gui.notification.DayCounterNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.minecraft.client.Minecraft;
-import net.minecraft.network.chat.Component;
 
 public class DayCounterManager {
     private static final int UPDATE_DELAY_TICKS = 100;

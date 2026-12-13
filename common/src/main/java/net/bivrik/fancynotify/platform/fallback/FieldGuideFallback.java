@@ -1,6 +1,6 @@
 package net.bivrik.fancynotify.platform.fallback;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.platform.api.FieldGuideApi;
 import net.minecraft.client.gui.components.toasts.Toast;
 

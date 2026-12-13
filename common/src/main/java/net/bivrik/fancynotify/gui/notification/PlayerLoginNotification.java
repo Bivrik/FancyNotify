@@ -1,8 +1,8 @@
 package net.bivrik.fancynotify.gui.notification;
 
 import com.mojang.blaze3d.systems.RenderSystem;
-import net.bivrik.fancynotify.api.gui.icon.Icon;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.icon.Icon;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.utility.Color;
 import net.bivrik.fancynotify.utility.Components;
 import net.bivrik.fancynotify.utility.ResourceLocations;

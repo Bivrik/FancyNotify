@@ -1,6 +1,6 @@
-package net.bivrik.fancynotify.api.gui.notification;
+package net.bivrik.fancynotify.internal.gui.notification;
 
-import net.bivrik.fancynotify.api.gui.icon.Icon;
+import net.bivrik.fancynotify.internal.gui.icon.Icon;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;

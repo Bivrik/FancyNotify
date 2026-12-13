@@ -1,6 +1,6 @@
 package net.bivrik.fancynotify.notification;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationContext;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationContext;
 
 public record NotificationContextImpl(float globalX, float globalY, float elapsedTicks, int animationDurationTicks) implements NotificationContext {
     @Override
