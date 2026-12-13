@@ -1,7 +1,7 @@
 package net.bivrik.fancynotify.biome;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.gui.notification.BiomeNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.core.Holder;

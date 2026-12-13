@@ -1,6 +1,6 @@
-package net.bivrik.fancynotify.api.gui.notification;
+package net.bivrik.fancynotify.internal.gui.notification;
 
-import net.bivrik.fancynotify.api.FancyNotifyApi;
+import net.bivrik.fancynotify.internal.FancyNotifyApi;
 import org.jetbrains.annotations.ApiStatus;
 
 /**

@@ -1,13 +1,13 @@
 package net.bivrik.fancynotify.notification;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import net.bivrik.fancynotify.api.gui.notification.ExpandableNotification;
-import net.bivrik.fancynotify.api.gui.notification.Notification;
-import net.bivrik.fancynotify.api.gui.notification.NotificationIdentifier;
 import net.bivrik.fancynotify.config.ConfigManager;
 import net.bivrik.fancynotify.config.data.GeneralConfig;
 import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.gui.notification.WrappedToastNotification;
+import net.bivrik.fancynotify.internal.gui.notification.ExpandableNotification;
+import net.bivrik.fancynotify.internal.gui.notification.Notification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationIdentifier;
 import net.bivrik.fancynotify.notification.animation.Easing;
 import net.bivrik.fancynotify.notification.animation.Keyframe;
 import net.minecraft.client.Minecraft;

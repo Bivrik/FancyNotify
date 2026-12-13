@@ -1,13 +1,13 @@
 package net.bivrik.fancynotify;
 
-import net.bivrik.fancynotify.api.FancyNotifyApi;
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.biome.BiomeManager;
 import net.bivrik.fancynotify.config.ConfigManager;
 import net.bivrik.fancynotify.core.Constants;
 import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.eventbus.EventBus;
 import net.bivrik.fancynotify.eventbus.EventBusImpl;
+import net.bivrik.fancynotify.internal.FancyNotifyApi;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.notification.NotificationEngine;
 import net.bivrik.fancynotify.notification.NotificationEngineImpl;
 import net.bivrik.fancynotify.particle.Particle2DEngine;

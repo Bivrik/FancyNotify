@@ -1,7 +1,7 @@
 package net.bivrik.fancynotify.weather;
 
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.gui.notification.WeatherNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.minecraft.network.protocol.game.ClientboundGameEventPacket;
 
 public class WeatherManager {

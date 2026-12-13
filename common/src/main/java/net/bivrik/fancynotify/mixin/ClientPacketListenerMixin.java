@@ -2,8 +2,8 @@ package net.bivrik.fancynotify.mixin;
 
 import com.mojang.authlib.GameProfile;
 import net.bivrik.fancynotify.FancyNotify;
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.gui.notification.PlayerLoginNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.minecraft.client.gui.screens.social.PlayerSocialManager;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.multiplayer.ClientPacketListener;

@@ -2,8 +2,8 @@ package net.bivrik.fancynotify.notification;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
-import net.bivrik.fancynotify.api.gui.icon.Icon;
-import net.bivrik.fancynotify.api.gui.notification.NotificationGraphics;
+import net.bivrik.fancynotify.internal.gui.icon.Icon;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationGraphics;
 import net.bivrik.fancynotify.notification.animation.NotificationAnimator;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;

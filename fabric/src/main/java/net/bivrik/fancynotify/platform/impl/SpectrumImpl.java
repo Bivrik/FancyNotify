@@ -3,13 +3,13 @@ package net.bivrik.fancynotify.platform.impl;
 import de.dafuqs.spectrum.progression.toast.MessageToast;
 import de.dafuqs.spectrum.progression.toast.RevelationToast;
 import de.dafuqs.spectrum.progression.toast.UnlockedRecipeToast;
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.compat.spectrum.MessageToastAccessor;
 import net.bivrik.fancynotify.compat.spectrum.RevelationToastAccessor;
 import net.bivrik.fancynotify.compat.spectrum.UnlockedRecipeToastAccessor;
 import net.bivrik.fancynotify.compat.spectrum.notification.MessageNotification;
 import net.bivrik.fancynotify.compat.spectrum.notification.RevelationNotification;
 import net.bivrik.fancynotify.compat.spectrum.notification.UnlockedRecipeNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.platform.api.SpectrumApi;
 import net.minecraft.client.gui.components.toasts.Toast;
 

@@ -2,11 +2,11 @@ package net.bivrik.fancynotify.mixin;
 
 import net.bivrik.fancynotify.FancyNotify;
 import net.bivrik.fancynotify.accessor.AdvancementAccessor;
-import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.core.Constants;
 import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.gui.notification.AdvancementNotification;
 import net.bivrik.fancynotify.gui.notification.WrappedToastNotification;
+import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.bivrik.fancynotify.notification.NotificationEngine;
 import net.bivrik.fancynotify.platform.Services;
 import net.minecraft.advancements.DisplayInfo;
