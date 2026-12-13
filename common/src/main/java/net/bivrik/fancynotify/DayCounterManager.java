@@ -1,7 +1,6 @@
 package net.bivrik.fancynotify;
 
 import net.bivrik.fancynotify.config.ConfigManager;
-import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.gui.notification.DayCounterNotification;
 import net.bivrik.fancynotify.internal.gui.notification.NotificationManager;
 import net.minecraft.client.Minecraft;
@@ -34,15 +33,12 @@ public class DayCounterManager {
             int dayCount = (int) Math.floor(minecraft.level.getDayTime() / 24000.0);
 
             if (dayCount != lastDaySaved && dayCount != 0) {
-                Log.info("[DEBUG] New day: {}", dayCount);
                 if (dayCount % configManager.getGeneralConfig().intervalDays.get() == 0) {
                     notificationManager.add(new DayCounterNotification(dayCount));
                 }
             }
 
             lastDaySaved = dayCount;
-
-            Log.info("[DEBUG] Current: {}", dayCount);
         }
     }
 }
