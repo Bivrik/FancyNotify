@@ -5,14 +5,12 @@ import com.mojang.math.Axis;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.util.Mth;
 
-import java.awt.*;
-
 public class Particle2D {
     private boolean isAlive = true;
-    private int timeTicks;
+    private int ageTicks;
     private final int lifetimeTicks;
 
-    private final Color color;
+    private final int color;
 
     private float previousX;
     private float previousY;
@@ -28,7 +26,7 @@ public class Particle2D {
     private final float startScale;
     private final float endScale;
 
-    public Particle2D(int lifetimeTicks, float spawnX, float spawnY, int angle, float speed, float movementFriction, int startRotation, int endRotation, float startScale, float endScale, Color color) {
+    public Particle2D(int lifetimeTicks, float spawnX, float spawnY, int angle, float speed, float movementFriction, int startRotation, int endRotation, float startScale, float endScale, int color) {
         this.lifetimeTicks = Math.max(lifetimeTicks, 0);
         this.movementFriction = Mth.clamp(1.0f - movementFriction, 0, 1);
         this.color = color;
@@ -54,8 +52,8 @@ public class Particle2D {
             return;
         }
 
-        timeTicks++;
-        if (timeTicks > lifetimeTicks) {
+        ageTicks++;
+        if (ageTicks > lifetimeTicks) {
             isAlive = false;
             return;
         }
@@ -76,12 +74,12 @@ public class Particle2D {
 
     // Batching but it's too much effort for now
     public void render(GuiGraphics guiGraphics, float partialTick) {
-        if (!isAlive || timeTicks == 0) {
+        if (!isAlive || ageTicks == 0) {
             return;
         }
 
-        float renderTimeTicks = timeTicks + partialTick;
-        float progress = Math.min(renderTimeTicks / lifetimeTicks, 1);
+        float renderElapsedTicks = ageTicks + partialTick;
+        float progress = Math.min(renderElapsedTicks / lifetimeTicks, 1);
 
         float renderX = previousX + (currentX - previousX) * partialTick;
         float renderY = previousY + (currentY - previousY) * partialTick;
@@ -93,7 +91,7 @@ public class Particle2D {
         stack.translate(renderX, renderY, 0);
         stack.scale(renderScale, renderScale, 1);
         stack.rotateAround(Axis.ZP.rotationDegrees(renderRotation), 0, 0, 0);
-        guiGraphics.fill(-2, -2, 2, 2, color.getRGB());
+        guiGraphics.fill(-2, -2, 2, 2, color);
         stack.popPose();
     }
 }

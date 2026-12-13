@@ -1,5 +1,8 @@
 package net.bivrik.fancynotify.config;
 
+import net.bivrik.fancynotify.config.data.Config;
+import net.bivrik.fancynotify.config.data.FiltersConfig;
+import net.bivrik.fancynotify.config.data.GeneralConfig;
 import net.bivrik.fancynotify.core.Constants;
 import net.bivrik.fancynotify.core.Log;
 import net.bivrik.fancynotify.utility.JsonHelper;
@@ -50,7 +53,7 @@ public class ConfigManager {
         }
         LOGGER.info("Successfully read config {}", configClass.getSimpleName());
         T result = optionalConfig.get();
-        if (result instanceof IListenerRegistrar listenerRegistrar) {
+        if (result instanceof ListenerRegistrar listenerRegistrar) {
             listenerRegistrar.registerListeners();
         }
         LOGGER.info(result.toString());

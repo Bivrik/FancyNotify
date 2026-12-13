@@ -1,8 +1,7 @@
 package net.bivrik.fancynotify.mixin;
 
 import net.bivrik.fancynotify.FancyNotify;
-import net.bivrik.fancynotify.notification.NotificationManager;
-import net.bivrik.fancynotify.notification.gui.SystemNotification;
+import net.bivrik.fancynotify.gui.notification.SystemNotification;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.toasts.SystemToast;
 import net.minecraft.client.gui.components.toasts.ToastComponent;
@@ -44,9 +43,6 @@ public class SystemToastMixin {
 
     @Unique
     private static void fancyNotify$add(SystemToast.SystemToastIds id, Component title, Component message) {
-        NotificationManager manager = FancyNotify.getInstance().getNotificationManager();
-        if (manager != null) {
-            manager.add(new SystemNotification(manager, SystemNotification.Identifier.fromSystemToastId(id), title, message));
-        }
+        FancyNotify.getInstance().getNotificationManager().add(new SystemNotification(SystemNotification.Type.fromSystemToastIds(id), title, message));
     }
 }

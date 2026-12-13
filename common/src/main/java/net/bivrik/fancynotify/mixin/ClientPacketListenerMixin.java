@@ -2,8 +2,8 @@ package net.bivrik.fancynotify.mixin;
 
 import com.mojang.authlib.GameProfile;
 import net.bivrik.fancynotify.FancyNotify;
-import net.bivrik.fancynotify.notification.NotificationManager;
-import net.bivrik.fancynotify.notification.gui.PlayerLoginNotification;
+import net.bivrik.fancynotify.api.gui.notification.NotificationManager;
+import net.bivrik.fancynotify.gui.notification.PlayerLoginNotification;
 import net.minecraft.client.gui.screens.social.PlayerSocialManager;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.multiplayer.ClientPacketListener;
@@ -49,7 +49,7 @@ public abstract class ClientPacketListenerMixin {
 
             Player player = this.level.getPlayerByUUID(profile.getId());
             boolean hasHat = player != null && player.isModelPartShown(PlayerModelPart.HAT);
-            manager.add(new PlayerLoginNotification(manager, profile.getName(), playerInfo::getSkinLocation, hasHat));
+            manager.add(new PlayerLoginNotification(profile.getName(), playerInfo::getSkinLocation, hasHat));
         }
     }
 }
